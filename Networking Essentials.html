@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)https://app.excalidraw.com/l/56zGeHiLyKZ/nfrypwDYa4 -->
+<html lang="en" dir="ltr" style="overscroll-behavior-x: none;"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="build-sha" content="8e275590589841fc41e6340311e831607e01a561">
+
+    <title>Networking Essentials — Excalidraw Plus</title>
+    
+
+    <link rel="preconnect" href="https://firestore.googleapis.com/" crossorigin="true">
+    <!-- Firebase Auth refreshes the token and validates the stored user
+         before the app knows who is signed in. Remove the two Google hosts
+         once all of Plus is on Better Auth (PLUS_BETTER_AUTH_WORKSPACE_IDS=*), which
+         checks the session with backend.excalidraw.com instead -->
+    <link rel="preconnect" href="https://securetoken.googleapis.com/" crossorigin="">
+    <link rel="preconnect" href="https://identitytoolkit.googleapis.com/" crossorigin="">
+    <!-- Chrome keeps separate connections for requests with and without
+         cookies: the API's bearer-token requests use the first, Better Auth's
+         credentialed session check the second -->
+    <link rel="preconnect" href="https://backend.excalidraw.com/" crossorigin="">
+    <link rel="preconnect" href="https://backend.excalidraw.com/">
+    <link rel="dns-prefetch" href="https://firestore.googleapis.com/">
+    <link rel="dns-prefetch" href="https://firebasestorage.googleapis.com/">
+    <link rel="dns-prefetch" href="https://plus-collab-lb.excalidraw.com/">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no, viewport-fit=cover">
+    <meta name="theme-color" content="#FFFFFF" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#1e1e1e" media="(prefers-color-scheme: dark)">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="https://app.excalidraw.com/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="https://app.excalidraw.com/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="https://app.excalidraw.com/favicon-16x16.png">
+    <link rel="manifest" href="https://app.excalidraw.com/site.webmanifest">
+    <link rel="mask-icon" href="https://app.excalidraw.com/safari-pinned-tab.svg" color="#6965db">
+    <meta name="msapplication-TileColor" content="#603cba">
+
+    <!-- Primary Meta Tags -->
+    <meta name="title" content="Whiteboarding made easy">
+    <meta name="description" content="Whiteboarding tool with hand drawn like experience. Ideal for conducting interviews, drawing diagrams, prototypes or sketches and much more!">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:site_name" content="Excalidraw+">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://plus.excalidraw.com">
+    <meta property="og:title" content="Whiteboarding made easy">
+    <meta property="og:description" content="Whiteboarding tool with hand drawn like experience. Ideal for conducting interviews, drawing diagrams, prototypes or sketches and much more!">
+    <meta property="og:image" content="https://plus.excalidraw.com/twitter_card.png?v1">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://plus.excalidraw.com">
+    <meta property="twitter:domain" content="https://plus.excalidraw.com">
+    <meta property="twitter:title" content="Whiteboarding made easy">
+    <meta property="twitter:description" content="Whiteboarding tool with hand drawn like experience. Ideal for conducting interviews, drawing diagrams, prototypes or sketches and much more!">
+    <meta property="twitter:image" content="https://plus.excalidraw.com/twitter_card.png?v1">
+
+    <script>(function () { var KEY = "__chunk_reload__"; var MAX_RETRIES = 2; var DELAY = 3000; var ENTRY = "assets/index-BdYuA6HS.js"; function reload() { var count = +(sessionStorage.getItem(KEY) || 0); if (count >= MAX_RETRIES) return; sessionStorage.setItem(KEY, String(count + 1)); setTimeout(function () { var url = new URL(window.location.href); url.searchParams.set("__r", String(Date.now())); window.location.replace(url.toString()); }, DELAY); } document.addEventListener("error", function (e) { var el = e.target; if (el.tagName === "SCRIPT" && el.src && el.src.includes(ENTRY)) { reload(); } }, true); })()</script>
+
+    <!-- release version -->
+    <meta name="version" content="{version}">
+
+    <!-- Dark/Light mode -->
+    <script>
+      try {
+        function setTheme(theme) {
+          if (theme === "dark") {
+            document.documentElement.classList.add("dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+          }
+        }
+
+        function getTheme() {
+          const settings = localStorage.getItem("userSettings");
+          const theme = settings && JSON.parse(settings).theme;
+
+          if (theme && theme !== "system") {
+            return theme;
+          } else {
+            return window.matchMedia("(prefers-color-scheme: dark)").matches
+              ? "dark"
+              : "light";
+          }
+        }
+
+        setTheme(getTheme());
+      } catch (e) {
+        console.error("Error setting dark mode", e);
+      }
+    </script>
+    <link rel="stylesheet" href="./Networking Essentials_files/index-lhZ8jWeK.css"><style>html.dark{color:#d6d6d6;background-color:#232329}.preboot-canvas{background-image:radial-gradient(color-mix(in oklch,currentColor 14%,#0000) 1px,#0000 0);color:#343a40;pointer-events:none;background-size:22px 22px;position:fixed;top:0;bottom:0;left:0;right:0;-webkit-mask-image:radial-gradient(#000 35%,#0000 85%);mask-image:radial-gradient(#000 35%,#0000 85%)}html.dark .preboot-canvas{color:#ced4da}</style>
+
+    <!-- Preload all default fonts and Virgil for backwards compatibility to avoid swap on init -->
+    <link rel="preload" href="https://app.excalidraw.com/fonts/Excalifont/Excalifont-Regular-a88b72a24fb54c9f94e3b5fdaa7481c9.woff2" as="font" type="font/woff2" crossorigin="anonymous"><link rel="preload" href="https://app.excalidraw.com/fonts/Virgil/Virgil-Regular.woff2" as="font" type="font/woff2" crossorigin="anonymous"><link rel="preload" href="https://app.excalidraw.com/fonts/ComicShanns/ComicShanns-Regular-279a7b317d12eb88de06167bd672b4b4.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <!-- For Nunito only preload the latin range, which should be enough for now -->
+    <link rel="preload" href="https://fonts.gstatic.com/s/nunito/v26/XRXI3I6Li01BKofiOc5wtlZ2di8HDIkhdTQ3j6zbXWjgeg.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com/">
+    <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+    <!-- Source Sans 3 covers Cyrillic, which Assistant lacks; its subsets only
+         download when such glyphs render. Devanagari and CJK load per locale, see
+         src/i18n/localeFonts.ts. -->
+    <link rel="stylesheet" as="style" href="./Networking Essentials_files/css2" onload="this.onload=null;this.rel=&#39;stylesheet&#39;">
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <script defer="" src="./Networking Essentials_files/excalidraw_trk_mon_3.js" data-website-id="cd3a77db-7171-4ebb-9a03-8e515ef576b8" data-host-url="https://um.excalidraw.com" data-exclude-hash="true"></script>
+    <style>body{margin:0;padding:0}</style>
+    <script type="module" crossorigin="" src="./Networking Essentials_files/index-BdYuA6HS.js"></script>
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/rolldown-runtime-BCiCTKAo.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/jsx-runtime-h1EFsU0z.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/floating-ui.react-dom-C73_88j4.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/apps-constants-U5UlUz3z.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/classPrivateFieldGet2-CTG4WLEn.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/defineProperty-8aXuK8mq.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/index.browser-CXoAuoX5.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/locales-D3nNwlGt.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dist-v2JippyX.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/useHotkey-iVI3mFJl.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/scene-constants-CaAj3pd9.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/last-known-scene-versions-DAJXZZBK.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/preload-helper-BLdHbfdN.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/useUser-CDTwZAVh.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dist-85OIvr6z.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/global-constants-9juXND3x.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/socket-constants-CHApr8gE.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Skeleton-C_6Tkib2.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/DottedBackground-D6XEt2WH.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/IsMobileProvider--eJ3SsHZ.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/css-BvRk9kiK.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/utils-CfYOE-il.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/WorkspaceSkeleton-CiKGj1Zf.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/toArray-AQTPI_FV.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/isArrayLike-BS_PKJs1.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/ErrorMessage-DYhhHwhL.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Modal-0qfeyNMK.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/FullscreenSpinner-toon0Lpz.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/isMatch-5h9PiyQF.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/isArrayLikeObject-DJm8CFw9.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/emitter-B1udPK2H.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/isArguments-BkuJq0Nt.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/ButtonComponents-BD7wBHVW.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/FormComponents-Bu1qnsFD.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dist-BlHYp-b_.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/authHelpers-g_UnKCaw.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/useInfiniteQuery-B9bkUQXK.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Auth.workspaces-BonU-43D.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/useAuth-DOvTDWMK.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/UserSettingsContext-DHtzergO.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Workspace.atoms-DK0khrPF.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dayjs.min-Be_TItgo.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/i18n-P2RPKJXX.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/useChangeLocale-Cav_9xYs.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/react-use-clipboard.module-BvafhUTu.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/selectElement-BOfX9DfX.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/toString-B6yLHqBU.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Avatar-lqOwYpFM.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/DarkModeToggle-l-_xSEsq.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dist-D0IVIIxb.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Combination-BmSQ_4Da.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dist-qUKvCm40.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/dist-uDjAlws2.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Tooltip-CRkS97l9.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/RadioGroup-Bh8Gvbh8.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/aiNaming-CBmQLXtF.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/userAccountSettings-DEQgPQdL.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Navbar-BsIuoUky.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/PublicPageLayout-DxcuZ07s.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/ErrorPageLayout-DRyJza2l.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/sceneList-_BAxv7Rh.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/lazy-retry-CSqeo7Wo.js">
+    <link rel="modulepreload" crossorigin="" href="https://app.excalidraw.com/assets/Excalidraw.styles-E2vZEk14.js">
+    <link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/dist-C5qNGZJR.css">
+    <link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/Modal-BDAePoR0.css">
+    <link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/FullscreenSpinner-DdSMeYuv.css">
+    <link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/FormComponents-yBUUlXhO.css">
+    <link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/Navbar-DiG2Myr6.css">
+    <link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/index-D9g9aEa6.css">
+  <link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/PublicExcalidrawScene-fmD-jA1h.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/lib-5ltOx9y2.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/Excalidraw-CPKFqaek.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/dist-DOb7th9j.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useExportService-CT58Jhuh.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/passwordlessAuth-v-HCmHS4.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useFramePreview-DwyXW2fF.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/scene-BeqGVdrl.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/schemas-CkeerGxz.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/prod-CBAtrK-A.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/excalidraw-shared-B7XXTY1O.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useEditorPreferencesSync-B99gIDgN.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useFormHook-Bfbxshje.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/fullscreen-BiOkvHbl.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useRangeSelection-C0Uv-mVm.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/editorLanguages-Bxy4kI1K.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/excalidraw-file-manager-iy7kP0_4.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/orderBy-hmMjMBiT.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/toPath-CHoaB34l.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/toNumber-B5T24It4.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/iteratee-BMvZ9O4a.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/isIterateeCall-DI4H6FXK.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/IconActionButton-BTLnCm0k.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/Dropdown-F0y8hRKI.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/DropdownSaveSlidesSub-Rrp0iym-.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/Select-lEkJXONl.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/react-select.esm-CrO_oMsx.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useStateManager-7e1e8489.esm-Byro4vwi.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/dist-CnsAOJkp.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/presentations-DPtoXuW3.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/slideAnimations-BBG6dxg6.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useExcalidrawScene-DvqiHW28.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/excalidrawAPIAtom-Cmxvd3Sx.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/FramePreviewItem-BUL8dQje.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/truncate-BlzAHvS-.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/ShareSlidesModal-CXSTEnE5.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/ToggleButton-BLENJEPC.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useSceneSlides-BSqSBeXt.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/LinkInput-DwMH1zdy.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/Badge-DIU7xsFI.js"><link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/useEditorPreferencesSync-Do-vtfx0.css"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/SceneMoveModal-CXARvRYH.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/range-CYTESHT1.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/uniq-CCSxxmT6.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useCallbacks-xtOam7Pd.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/delayBy-uR2jYT6g.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useWorkspaceUsers-D-0RaNZl.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useWorkspace-B_RABnKw.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useCollection-adpKsAdI.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/uniqBy-DgnNulM4.js"><link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/SceneMoveModal-CpP0A-qW.css"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useAudioDevices-DrtkrcVs.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/groupBy-D2hoC06s.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/keyBy-DfTVuKDd.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/RichText-BondUaZw.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useQuery-BOgXJlCc.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useStable-BTcfBixR.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/DevelopmentScreenShareOptions-Ck4sOM2G.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/PreferencesPageDropdown-BYDoqISj.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/relativeTime-CVpRaa1w.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/SignInButton-D2OFyFyY.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useSignInHelpers-CSdmMXdj.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useCancelOnUnmount-BRNZgFwJ.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/SceneEditingModal-gSJfLYkQ.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useWithReplaceHistory-B2JsNB9f.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useSettings-lLzQL4Kt.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useNavigationGuard-BhMPXWWL.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/AudioDeviceSettings-DuUy1i1V.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/SupportEmail-ZG3UAig1.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/random-username-CUvBsBVh.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/sample-UJSGQylo.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/ScenePreview-DkVK-6rD.js"><link rel="stylesheet" crossorigin="" href="./Networking Essentials_files/ScenePreview-36A_SfUe.css"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/PresentationDecor-DV2I4loD.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useDocumentTitle-Dn1kgVVP.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useNoScrollbars-CdWE3TtF.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/useCollaboratorsManager-HGSO4Fny.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/resolvablePromise-IV9ELtDm.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/index.modern-DQwfqkDD.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/sceneRestore-Dkq8nlhe.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/ExcalidrawEditor-vKj8V65C.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/SplashScreen-Ds-9mqhT.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/WrapWithDaily-BMLvHxph.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/LivePingIndicator-DbAWjo_6.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/DevelopmentScreenShareLocalCapture-JlQpGhWu.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/SceneError-CkyGfkhT.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/RateLimitIllustration-DJtuxJtE.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/TimeoutIllustration-BTyxoqra.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/ServerErrorIllustration-Dh5aew1s.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/en-XVEFDSU2-CzTxL-6l.js"><link rel="modulepreload" as="script" crossorigin="" href="https://app.excalidraw.com/assets/module-Dy20FbXa.js"></head>
+
+  <body>
+    <script>
+      window.EXCALIDRAW_ASSET_PATH = "/";
+
+      // temporarily enabling for E+ to gather analytics about source of current issues with fractional indices
+      window.DEBUG_FRACTIONAL_INDICES = true;
+    </script>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <!-- RENDER REACT PORTALS -->
+    <div id="overlay_portal"></div>
+    <!-- RENDER REACT APP -->
+    <main id="root" class="no-overflow"><div id="toast_portal"><div><div class="pointer-events-none fixed right-3 bottom-3 left-3 z-1000 sm:right-6 sm:bottom-5 sm:left-auto"><div role="region" aria-label="Notifications (F8)" tabindex="-1" style="pointer-events: none;"><ol tabindex="-1" class="flex w-[calc(100vw-1.5rem)] max-w-[430px] flex-col gap-3.5 sm:w-[410px]"></ol></div></div></div></div><div class="ExcalidrawWrapper is-public" style="width: 100%; height: 100%;"><div class="relative h-full w-full overflow-hidden"><div class="relative size-full"><div><audio autoplay="" data-session-id="" data-audio-type="audio" data-subscribed="false"></audio><audio autoplay="" data-session-id="" data-audio-type="audio" data-subscribed="false"></audio><audio autoplay="" data-session-id="" data-audio-type="audio" data-subscribed="false"></audio><audio autoplay="" data-session-id="" data-audio-type="audio" data-subscribed="false"></audio><audio autoplay="" data-session-id="" data-audio-type="audio" data-subscribed="false"></audio></div><div class="safe-screenshare-area excalidraw pointer-events-none !fixed z-10 rounded-lg"><div class="pointer-events-none absolute inset-0 z-10"></div></div><div translate="no" class="excalidraw excalidraw-container notranslate excalidraw--view-mode" tabindex="0" style="--ui-pointerEvents: all; --right-sidebar-width: 302px; --zen-mode-transition-duration: 250ms;"><div class="layer-ui__wrapper"><div class="FixedSideContainer FixedSideContainer_side_top"><div class="App-menu App-menu_top"><div class="Stack Stack_vertical App-menu_top__left" style="--gap: 6;"><div style="position: relative;"><div class="excalidraw-ui-top-left"><button type="button" class="excalidraw-button !border-0 shadow-[0_0_0_1px_var(--box-shadow-normal)] active:shadow-[--box-shadow-active] mr-1 !bg-transparent shadow-none hover:!bg-transparent active:!bg-transparent" style="--button-bg: transparent; --box-shadow-normal: transparent; --box-shadow-active: transparent;"><svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="flex-shrink-0 text-[var(--logo-icon-color,var(--color-primary))] !h-9 !w-9" style="height: 2.5rem;"><path d="M39.9 32.889a.326.326 0 0 0-.279-.056c-2.094-3.083-4.774-6-7.343-8.833l-.419-.472a.212.212 0 0 0-.056-.139.586.586 0 0 0-.167-.111l-.084-.083-.056-.056c-.084-.167-.28-.278-.475-.167-.782.39-1.507.973-2.206 1.528-.92.722-1.842 1.445-2.708 2.25a8.405 8.405 0 0 0-.977 1.028c-.14.194-.028.361.14.444-.615.611-1.23 1.223-1.843 1.861a.315.315 0 0 0-.084.223c0 .083.056.166.111.194l1.09.833v.028c1.535 1.528 4.244 3.611 7.12 5.861.418.334.865.667 1.284 1 .195.223.39.473.558.695.084.11.28.139.391.055.056.056.14.111.196.167a.398.398 0 0 0 .167.056.255.255 0 0 0 .224-.111.394.394 0 0 0 .055-.167c.029 0 .028.028.056.028a.318.318 0 0 0 .224-.084l5.082-5.528a.309.309 0 0 0 0-.444Zm-14.63-1.917a.485.485 0 0 0 .111.14c.586.5 1.2 1 1.843 1.555l-2.569-1.945-.251-.166c-.056-.028-.112-.084-.168-.111l-.195-.167.056-.056.055-.055.112-.111c.866-.861 2.346-2.306 3.1-3.028-.81.805-2.43 3.167-2.095 3.944Zm8.767 6.89-2.122-1.612a44.713 44.713 0 0 0-2.625-2.5c1.145.861 2.122 1.611 2.262 1.75 1.117.972 1.06.806 1.815 1.445l.921.666a1.06 1.06 0 0 1-.251.25Zm.558.416-.056-.028c.084-.055.168-.111.252-.194l-.196.222ZM1.089 5.75c.055.361.14.722.195 1.056.335 1.833.67 3.5 1.284 4.75l.252.944c.084.361.223.806.363.917 1.424 1.25 3.602 3.11 5.947 4.889a.295.295 0 0 0 .363 0s0 .027.028.027a.254.254 0 0 0 .196.084.318.318 0 0 0 .223-.084c2.988-3.305 5.221-6.027 6.813-8.305.112-.111.14-.278.14-.417.111-.111.195-.25.307-.333.111-.111.111-.306 0-.39l-.028-.027c0-.055-.028-.139-.084-.167-.698-.666-1.2-1.138-1.731-1.638-.922-.862-1.871-1.75-3.881-3.75l-.028-.028c-.028-.028-.056-.056-.112-.056-.558-.194-1.703-.389-3.127-.639C6.087 2.223 3.21 1.723.614.944c0 0-.168 0-.196.028l-.083.084c-.028.027-.056.055-.224.11h.056-.056c.028.167.028.278.084.473 0 .055.112.5.112.555l.782 3.556Zm15.496 3.278-.335-.334c.084.112.196.195.335.334Zm-3.546 4.666-.056.056c0-.028.028-.056.056-.056Zm-2.038-10c.168.167.866.834 1.033.973-.726-.334-2.54-1.167-3.379-1.445.838.167 1.983.334 2.346.472ZM1.424 2.306c.419.722.754 3.222 1.089 5.666-.196-.778-.335-1.555-.503-2.278-.251-1.277-.503-2.416-.838-3.416.056 0 .14 0 .252.028Zm-.168-.584c-.112 0-.223-.028-.307-.028 0-.027 0-.055-.028-.055.14 0 .223.028.335.083Zm-1.089.222c0-.027 0-.027 0 0ZM39.453 1.333c.028-.11-.558-.61-.363-.639.42-.027.42-.666 0-.666-.558.028-1.144.166-1.675.25-.977.194-1.982.389-2.96.61-2.205.473-4.383.973-6.561 1.557-.67.194-1.424.333-2.066.666-.224.111-.196.333-.084.472-.056.028-.084.028-.14.056-.195.028-.363.056-.558.083-.168.028-.252.167-.224.334 0 .027.028.083.028.11-1.173 1.556-2.485 3.195-3.909 4.945-1.396 1.611-2.876 3.306-4.356 5.056-4.719 5.5-10.052 11.75-15.943 17.25a.268.268 0 0 0 0 .389c.028.027.056.055.084.055-.084.084-.168.14-.252.222-.056.056-.084.111-.084.167a.605.605 0 0 0-.111.139c-.112.111-.112.305.028.389.111.11.307.11.39-.028.029-.028.029-.056.056-.056a.44.44 0 0 1 .615 0c.335.362.67.723.977 1.028l-.698-.583c-.112-.111-.307-.083-.39.028-.113.11-.085.305.027.389l7.427 6.194c.056.056.112.056.196.056s.14-.028.195-.084l.168-.166c.028.027.083.027.111.027.084 0 .14-.027.196-.083 10.052-10.055 18.15-17.639 27.42-24.417.083-.055.111-.166.111-.25.112 0 .196-.083.251-.194 1.704-5.194 2.039-9.806 2.15-12.083v-.028c0-.028.028-.056.028-.083.028-.056.028-.084.028-.084a1.626 1.626 0 0 0-.111-1.028ZM21.472 9.5c.446-.5.893-1.028 1.34-1.5-2.876 3.778-7.65 9.583-14.408 16.5 4.607-5.083 9.242-10.333 13.068-15ZM5.193 35.778h.084-.084Zm3.462 3.194c-.027-.028-.027-.028 0-.028v.028Zm4.16-3.583c.224-.25.448-.472.699-.722 0 0 0 .027.028.027-.252.223-.475.445-.726.695Zm1.146-1.111c.14-.14.279-.334.446-.5l.028-.028c1.648-1.694 3.351-3.389 5.082-5.111l.028-.028c.419-.333.921-.694 1.368-1.028a379.003 379.003 0 0 0-6.952 6.695ZM24.794 6.472c-.921 1.195-1.954 2.778-2.82 4.028-2.736 3.944-11.532 13.583-11.727 13.75a1976.983 1976.983 0 0 1-8.042 7.639l-.167.167c-.14-.167-.14-.417.028-.556C14.49 19.861 22.03 10.167 25.074 5.917c-.084.194-.14.36-.28.555Zm4.83 5.695c-1.116-.64-1.646-1.64-1.34-2.611l.084-.334c.028-.083.084-.194.14-.277.307-.5.754-.917 1.257-1.167.027 0 .055 0 .083-.028-.028-.056-.028-.139-.028-.222.028-.167.14-.278.335-.278.335 0 1.369.306 1.76.639.111.083.223.194.335.305.14.167.363.445.474.667.056.028.112.306.196.445.056.222.111.472.084.694-.028.028 0 .194-.028.194a2.668 2.668 0 0 1-.363 1.028c-.028.028-.028.056-.056.084l-.028.027c-.14.223-.335.417-.53.556-.643.444-1.369.583-2.095.389 0 0-.195-.084-.28-.111Zm8.154-.834a39.098 39.098 0 0 1-.893 3.167c0 .028-.028.083 0 .111-.056 0-.084.028-.14.056-2.206 1.61-4.356 3.305-6.506 5.028 1.843-1.64 3.686-3.306 5.613-4.945.558-.5.949-1.139 1.06-1.861l.28-1.667v-.055c.14-.334.67-.195.586.166Z" fill="currentColor"></path></svg></button><div class="dropdown-menu-event-wrapper" style="display: contents;"><button type="button" id="radix-_r_4_" aria-haspopup="menu" aria-expanded="false" data-state="closed" class="dropdown-menu-button main-menu-trigger zen-mode-transition" data-testid="main-menu-trigger"><svg aria-hidden="true" focusable="false" role="img" viewBox="0 0 24 24" class="" fill="none" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.5"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><line x1="4" y1="6" x2="20" y2="6"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="18" x2="20" y2="18"></line></g></svg></button></div></div></div><div class="selected-shape-actions-container"></div></div><div class="layer-ui__wrapper__top-right zen-mode-transition"><div class="call-btn-wrapper"><div class="" data-state="closed"><button type="button" class="excalidraw-button !border-0 shadow-[0_0_0_1px_var(--box-shadow-normal)] active:shadow-[--box-shadow-active] relative disabled:!cursor-not-allowed disabled:!opacity-50" style="--button-bg: var(--color-surface-low); --button-width: var(--lg-button-size); --button-height: var(--lg-button-size); --box-shadow-normal: var(--color-surface-lowest); --box-shadow-active: var(--color-brand-active);"><svg aria-hidden="true" focusable="false" role="img" class=" Icon " viewBox="0 0 24 24" fill="none" stroke-width="2" stroke="currentColor" stroke-linecap="round" style="width: var(--lg-icon-size); height: var(--lg-icon-size); flex: 0 0 auto;"><g stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2"></path></g></svg></button></div></div></div></div></div><footer role="contentinfo" class="layer-ui__wrapper__footer App-menu App-menu_bottom"><div class="layer-ui__wrapper__footer-left zen-mode-transition"><div class="Stack Stack_vertical" style="--gap: 2;"><section aria-labelledby="ga_nNQqXGGez6SxkWC3T0-canvasActions-title"><h2 class="visually-hidden" id="ga_nNQqXGGez6SxkWC3T0-canvasActions-title">Canvas actions</h2><div class="zoom-actions"><div class="dropdown-menu-event-wrapper" style="display: contents;"><button type="button" id="radix-_r_2_" aria-haspopup="menu" aria-expanded="false" data-state="closed" class="dropdown-menu-button zoom-menu-trigger zen-mode-transition" data-testid="zoom-menu-trigger" aria-label="Zoom: 76%">76%</button></div><div class="minimap-toggle zen-mode-transition"><div class="excalidraw-tooltip-wrapper"><button class="ToolIcon ToolIcon_type_toggle ToolIcon_size_medium minimap-toggle-button" type="button" aria-label="Minimap" aria-pressed="false" data-testid="button-minimap" aria-disabled="false"><div class="ToolIcon__icon"><svg aria-hidden="true" focusable="false" role="img" viewBox="0 0 24 24" class="" fill="none" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.25"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><path d="M3 7l6 -3l6 3l6 -3v13l-6 3l-6 -3l-6 3v-13"></path><path d="M9 4v13"></path><path d="M15 7v13"></path></g></svg></div></button></div><span class="minimap-announcement-dot" aria-hidden="true"></span></div></div></section></div></div><div class="footer-center zen-mode-transition"><div style="margin-inline-start: 0.6em;"><div class="" data-state="closed"><button type="button" class="excalidraw-button !border-0 shadow-[0_0_0_1px_var(--box-shadow-normal)] active:shadow-[--box-shadow-active]" style="--button-bg: var(--color-surface-low); --button-width: var(--lg-button-size); --button-height: var(--lg-button-size); --box-shadow-normal: var(--color-surface-lowest); --box-shadow-active: var(--color-brand-active);"><svg aria-hidden="true" focusable="false" role="img" class="!flex-auto Icon " viewBox="0 0 24 24" fill="none" stroke-width="2" stroke="currentColor" stroke-linecap="round" style="flex: 0 0 auto;"><g stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20l1.3 -3.9c-2.324 -3.437 -1.426 -7.872 2.1 -10.374c3.526 -2.501 8.59 -2.296 11.845 .48c3.255 2.777 3.695 7.266 1.029 10.501c-2.666 3.235 -7.615 4.215 -11.574 2.293l-4.7 1"></path></g></svg></button></div></div></div><div class="layer-ui__wrapper__footer-right zen-mode-transition"><div style="position: relative;"><div class="excalidraw-tooltip-wrapper"><button class="help-icon" type="button" aria-label="Help"><svg aria-hidden="true" focusable="false" role="img" viewBox="0 0 24 24" class="" fill="none" stroke-width="2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><g stroke-width="1.5"><path stroke="none" d="M0 0h24v24H0z" fill="none"></path><circle cx="12" cy="12" r="9"></circle><line x1="12" y1="17" x2="12" y2="17.01"></line><path d="M12 13.5a1.5 1.5 0 0 1 1 -1.5a2.6 2.6 0 1 0 -3 -4"></path></g></svg></button></div></div></div><button type="button" class="disable-zen-mode">Exit zen mode</button></footer></div><div class="excalidraw-textEditorContainer"></div><div class="excalidraw-contextMenuContainer"></div><div class="excalidraw-eye-dropper-container"></div><div class="SVGLayer"><svg></svg></div><div class="excalidraw__canvas-wrapper"><canvas width="1920" height="913" class="excalidraw__canvas static" style="width: 1920px; height: 913px;"></canvas></div><canvas class="excalidraw__canvas interactive" width="1920" height="913" style="width: 1920px; height: 913px; cursor: grab;">Drawing canvas</canvas></div></div></div></div></main>
+  
+
+</body></html>
