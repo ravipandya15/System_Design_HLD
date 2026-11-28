@@ -1,7 +1,7 @@
 {
   "type": "excalidraw",
   "version": 2,
-  "source": "https://app.excalidraw.com",
+  "source": "https://excalidraw.com",
   "elements": [
     {
       "id": "2MSnQt3hRLnzz-RDpkj4B",
@@ -1952,7 +1952,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -2143,7 +2142,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -2567,7 +2565,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -2830,7 +2827,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -6844,7 +6840,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -7202,7 +7197,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -7393,7 +7387,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -7817,7 +7810,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -8084,7 +8076,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -8289,7 +8280,6 @@
       "startArrowhead": null,
       "endArrowhead": "arrow",
       "elbowed": false,
-      "moveMidPointsWithElement": false,
       "created": null
     },
     {
@@ -11066,6 +11056,86 @@
       "created": null,
       "labelPosition": null,
       "baseFontSize": null
+    },
+    {
+      "id": "0HqPciNGh6DDojv6Z15jc",
+      "type": "text",
+      "x": 1292.9699164351498,
+      "y": 2665.0351821896825,
+      "width": 314.2877197265625,
+      "height": 80,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b32",
+      "roundness": null,
+      "seed": 324467132,
+      "version": 120,
+      "versionNonce": 551615164,
+      "isDeleted": false,
+      "boundElements": null,
+      "updated": 1794744528477,
+      "created": 1794744432396,
+      "link": null,
+      "locked": false,
+      "text": "ANN - Vector Database\n\n- Approximate nearest neighbour index\n- something k-nearest neightbour search",
+      "fontSize": 16,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "ANN - Vector Database\n\n- Approximate nearest neighbour index\n- something k-nearest neightbour search",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
+    },
+    {
+      "id": "7K-vPMnIUzjC-cVeuqlIW",
+      "type": "text",
+      "x": 1607.9284796991703,
+      "y": 2701.780347903818,
+      "width": 6.399993896484375,
+      "height": 60,
+      "angle": 0,
+      "strokeColor": "#1e1e1e",
+      "backgroundColor": "transparent",
+      "fillStyle": "solid",
+      "strokeWidth": 2,
+      "strokeStyle": "dashed",
+      "roughness": 0,
+      "opacity": 100,
+      "groupIds": [],
+      "frameId": null,
+      "index": "b33",
+      "roundness": null,
+      "seed": 411165372,
+      "version": 5,
+      "versionNonce": 910824708,
+      "isDeleted": true,
+      "boundElements": null,
+      "updated": 1794744518435,
+      "created": 1794744513424,
+      "link": null,
+      "locked": false,
+      "text": "\n\n",
+      "fontSize": 16,
+      "baseFontSize": null,
+      "fontFamily": 5,
+      "textAlign": "left",
+      "verticalAlign": "top",
+      "containerId": null,
+      "originalText": "\n\n",
+      "autoResize": true,
+      "lineHeight": 1.25,
+      "labelPosition": null
     }
   ],
   "appState": {
